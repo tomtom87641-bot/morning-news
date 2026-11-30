@@ -14,6 +14,15 @@
       <link>https://tomtom87641-bot.github.io/morning-news</link>
     </image>
     <item>
+      <title>朝のニュース 12月1日</title>
+      <description>労働の賃上げ合意・エーアイ翻訳の新機能・物価動向とにんじんの日構想・パチンコ新機種・マダミス深夜急行の乗客たち・代々木公園の灯りと音のまつり
+出典 関東精密機器労働組合連合会・東京メディアラボ・日本経済団体物価安定委員会・日本レジャー機器協会・劇団夜汽車座・代々木公園イベント主催者の発表</description>
+      <pubDate>Tue, 01 Dec 2026 06:19:54 +0900</pubDate>
+      <guid isPermaLink="false">morning-news-2026-12-01</guid>
+      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-01.mp3" length="5652668" type="audio/mpeg"/>
+      <itunes:duration>00:15:42</itunes:duration>
+    </item>
+    <item>
       <title>朝のニュース 十一月二十九日</title>
       <description>労働・組合: 港湾・私鉄・運輸の労組が年末一時金等でストライキ通知、東大阪労基署が書類送検
 ・AIとテクノロジー: エヌビディア創業者が復帰に意欲、アンソロピックが仕事向け新機能、韓国のAI活用調査、エーアイ企業の人材強化
@@ -84,17 +93,6 @@
       <guid isPermaLink="false">morning-news-2026-11-24</guid>
       <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-11-24.mp3" length="5714444" type="audio/mpeg"/>
       <itunes:duration>00:15:52</itunes:duration>
-    </item>
-    <item>
-      <title>朝のニュース 11月23日</title>
-      <description>労働・エーアイとテクノロジー・経済と社会・パチンコ業界・マダミスと謎解き・東京のイベントの六分野をお届けします。
-・連合の与野党への予算要請とフリーランス法の是正指導状況・エヌビディアの決算とエーアイ安全規制の検討・日銀審議委員の講演と冬のボーナス見通し・パチンコパチスロ両用機の披露・九段ハウスの没入型公演・レインボーライドとざんねんないきもの展
-
-参考媒体: 連合、労働新聞、愛知労働局、厚生労働省、共同通信、海外メディア、日本銀行、各調査機関、業界専門メディア、警察庁、各主催者、東京都</description>
-      <pubDate>Mon, 23 Nov 2026 06:32:28 +0900</pubDate>
-      <guid isPermaLink="false">morning-news-2026-11-23</guid>
-      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-11-23.mp3" length="5793932" type="audio/mpeg"/>
-      <itunes:duration>00:16:05</itunes:duration>
     </item>
   </channel>
 </rss>
