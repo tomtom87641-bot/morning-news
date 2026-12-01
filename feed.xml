@@ -14,6 +14,15 @@
       <link>https://tomtom87641-bot.github.io/morning-news</link>
     </image>
     <item>
+      <title>朝のニュース 12月2日</title>
+      <description>最低賃金の全国発効と医療労働組合の動き・トヨタとパナソニックのAI戦略・日経平均と東京都区部の物価・パチンコ業界の再編・マダミスとイマーシブシアターの新作・東京のクリスマスイルミネーション情報をお届けします。
+出典：厚生労働省、経済産業省、総務省、帝国データバンク、トヨタ、パナソニックホールディングス、各社発表、業界専門メディア、経済メディア、各イベント主催者発表</description>
+      <pubDate>Wed, 02 Dec 2026 06:31:16 +0900</pubDate>
+      <guid isPermaLink="false">morning-news-2026-12-02</guid>
+      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-02.mp3" length="5802716" type="audio/mpeg"/>
+      <itunes:duration>00:16:07</itunes:duration>
+    </item>
+    <item>
       <title>朝のニュース 12月1日</title>
       <description>労働の賃上げ合意・エーアイ翻訳の新機能・物価動向とにんじんの日構想・パチンコ新機種・マダミス深夜急行の乗客たち・代々木公園の灯りと音のまつり
 出典 関東精密機器労働組合連合会・東京メディアラボ・日本経済団体物価安定委員会・日本レジャー機器協会・劇団夜汽車座・代々木公園イベント主催者の発表</description>
@@ -85,14 +94,6 @@
       <guid isPermaLink="false">morning-news-2026-11-25</guid>
       <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-11-25.mp3" length="5743820" type="audio/mpeg"/>
       <itunes:duration>00:15:57</itunes:duration>
-    </item>
-    <item>
-      <title>朝のニュース 11月24日</title>
-      <description>労働(書類送検ラッシュと退職金訴訟)・エーアイ(新型サイバーモデルと巨額投資)・経済(GDP速報と電気ガス補助)・パチンコ(サンキョーの子会社化)・マダミスと謎解き・東京のイベント(クリスマスマーケットなど)。使用媒体は、各労働局、労働新聞、海外メディア、内閣府、帝国データバンク、業界専門メディア、各イベント主催者の発表です。</description>
-      <pubDate>Tue, 24 Nov 2026 06:28:18 +0900</pubDate>
-      <guid isPermaLink="false">morning-news-2026-11-24</guid>
-      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-11-24.mp3" length="5714444" type="audio/mpeg"/>
-      <itunes:duration>00:15:52</itunes:duration>
     </item>
   </channel>
 </rss>
