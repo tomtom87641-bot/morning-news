@@ -14,6 +14,15 @@
       <link>https://tomtom87641-bot.github.io/morning-news</link>
     </image>
     <item>
+      <title>朝のニュース 十二月五日</title>
+      <description>労働・カスタマーハラスメント対策と裁量労働制の議論・最低賃金の新たな論点・エーアイのモデル安全性と手首端末アプリ・経済社会のココイチ売却とエヌビディア・ルネサスの動き・パチンコ新機種と新分類・マダミスとイマーシブシアター・東京のイベント情報をお届けします。
+使用媒体：共同通信、厚生労働省、連合、中央労働災害防止協会、海外メディア各社、日本経済新聞、ブルームバーグ、業界専門メディア、各種情報サイト、主催者発表など。</description>
+      <pubDate>Sat, 05 Dec 2026 06:32:51 +0900</pubDate>
+      <guid isPermaLink="false">morning-news-2026-12-05</guid>
+      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-05.mp3" length="5678156" type="audio/mpeg"/>
+      <itunes:duration>00:15:46</itunes:duration>
+    </item>
+    <item>
       <title>朝のニュース 12月4日</title>
       <description>労働・UAゼンセンの来年の賃上げ方針・エーアイ・NECとドットディーの共創体制
 経済・日経平均六営業日続伸と訪日外国人動向・パチンコ・平和や京楽産業の新機種
@@ -81,22 +90,6 @@
       <guid isPermaLink="false">morning-news-2026-11-28</guid>
       <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-11-28.mp3" length="5762684" type="audio/mpeg"/>
       <itunes:duration>00:16:00</itunes:duration>
-    </item>
-    <item>
-      <title>朝のニュース 11月27日</title>
-      <description>労働・AI・経済・パチンコ・マダミスと謎解き・東京のイベントの六分野をお届けします。
-・労働：総合スーパーの特定最低賃金審議、JAMの春闘方針、建設業の賃上げ改定率、労基署の書類送検
-・AIとテクノロジー：オープンエーアイの新モデルと行列乗算の新証明、ソフトバンクの生成AI導入支援
-・経済と社会：景気動向指数確報値、日経平均、冬のボーナス見通し
-・パチンコ業界：新カテゴリー制度の開始、松原興産のクレーンゲーム新規開店、プレイヤー調査、全日遊連の要望
-・マダミスと謎解き：ジョルディーノの新作公演、探偵キャンプ上野店、ダズルの新作イマーシブシアター
-・東京のイベント：卵フェスin東京、三茶縁日、レジェンドリサーチ最終日、六本木ヒルズクリスマスマーケット
-
-参考media：共同通信、時事通信、厚生労働省、内閣府、各社報道、オープンエーアイ、ソフトバンク、日本遊技機工業組合、日本遊技関連事業協会、全日遊連、各イベント主催者、世田谷区</description>
-      <pubDate>Fri, 27 Nov 2026 06:28:09 +0900</pubDate>
-      <guid isPermaLink="false">morning-news-2026-11-27</guid>
-      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-11-27.mp3" length="5751164" type="audio/mpeg"/>
-      <itunes:duration>00:15:58</itunes:duration>
     </item>
   </channel>
 </rss>
