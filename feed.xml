@@ -14,6 +14,15 @@
       <link>https://tomtom87641-bot.github.io/morning-news</link>
     </image>
     <item>
+      <title>朝のニュース 12月7日</title>
+      <description>労働・AIテクノロジー・経済社会・パチンコ業界・マダミス謎解き・東京イベントの六分野をお届け。
+使った媒体:連合、国民春闘共闘委員会、アンソロピック、グーグル、東京都、NHK、経済産業省、日本銀行、業界専門メディア、矢野経済研究所、各種情報サイト</description>
+      <pubDate>Mon, 07 Dec 2026 06:26:30 +0900</pubDate>
+      <guid isPermaLink="false">morning-news-2026-12-07</guid>
+      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-07.mp3" length="5691548" type="audio/mpeg"/>
+      <itunes:duration>00:15:48</itunes:duration>
+    </item>
+    <item>
       <title>朝のニュース 12月6日</title>
       <description>熊本の最低賃金発効と賃金引上げ実態調査・AI法改正の方向性と楽天のAI活用、セミコンジャパン・楽天スーパーセールと東京都の物価、ファミマとJALのふるさと納税連携・横浜市とパチンコホールの喫煙室開放、新機種と決算・九段ハウスのイマーシブシアターとマーダーミステリー新作・ガウディのVR展示と目黒川、大井競馬場のイルミネーション
 
@@ -70,20 +79,6 @@
       <guid isPermaLink="false">morning-news-2026-12-01</guid>
       <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-01.mp3" length="5652668" type="audio/mpeg"/>
       <itunes:duration>00:15:42</itunes:duration>
-    </item>
-    <item>
-      <title>朝のニュース 十一月二十九日</title>
-      <description>労働・組合: 港湾・私鉄・運輸の労組が年末一時金等でストライキ通知、東大阪労基署が書類送検
-・AIとテクノロジー: エヌビディア創業者が復帰に意欲、アンソロピックが仕事向け新機能、韓国のAI活用調査、エーアイ企業の人材強化
-・経済と社会: 七〜九月期GDP一次速報、米の先端半導体迂回輸出規制
-・パチンコ業界: サンキョーとユニバーサルエンターテインメントの決算
-・マダミス謎解き: 東京メトロの新作イマーシブ、異変探しイマーシブの再演
-・東京のイベント: 新豊洲と芝公園、麻布台ヒルズ、上野不忍池、東京スカイツリータウンのクリスマスマーケット
-出典: 厚生労働省、海外メディア、韓国の経済メディア、内閣府、専門メディア、各社の発表、東京メトロ、主催者の発表など</description>
-      <pubDate>Sun, 29 Nov 2026 06:32:44 +0900</pubDate>
-      <guid isPermaLink="false">morning-news-2026-11-29</guid>
-      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-11-29.mp3" length="5724380" type="audio/mpeg"/>
-      <itunes:duration>00:15:53</itunes:duration>
     </item>
   </channel>
 </rss>
