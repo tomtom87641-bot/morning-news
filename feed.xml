@@ -14,6 +14,15 @@
       <link>https://tomtom87641-bot.github.io/morning-news</link>
     </image>
     <item>
+      <title>朝のニュース 12月8日</title>
+      <description>労働(フレックスタイム制見直し・女性坑内労働の規制見直し・リスキリング国民運動)・AI(ウィブル証券の生成AI連携・Sakana AIアプリ公開・Gemini 4 Live)・経済(パンチ工業とロボットバンクの提携・豊田合成の中国事業譲渡・ローソン×ゴディバ)・パチンコ(導入強化月間・ハートウェーブの新グッズ)・マダミス(名探偵プリキュア×リアル脱出ゲーム)・東京イベント(東京クリスマスマーケット・上野のクリスマスサーカスAURA・三井記念美術館の国宝展)
+出典:労働新聞、厚生労働省、共同通信、各種専門メディア、インプレス系メディア、海外メディア、業界団体発表、各種情報サイト</description>
+      <pubDate>Tue, 08 Dec 2026 06:24:59 +0900</pubDate>
+      <guid isPermaLink="false">morning-news-2026-12-08</guid>
+      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-08.mp3" length="5600540" type="audio/mpeg"/>
+      <itunes:duration>00:15:33</itunes:duration>
+    </item>
+    <item>
       <title>朝のニュース 12月7日</title>
       <description>労働・AIテクノロジー・経済社会・パチンコ業界・マダミス謎解き・東京イベントの六分野をお届け。
 使った媒体:連合、国民春闘共闘委員会、アンソロピック、グーグル、東京都、NHK、経済産業省、日本銀行、業界専門メディア、矢野経済研究所、各種情報サイト</description>
@@ -70,15 +79,6 @@
       <guid isPermaLink="false">morning-news-2026-12-02</guid>
       <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-02.mp3" length="5802716" type="audio/mpeg"/>
       <itunes:duration>00:16:07</itunes:duration>
-    </item>
-    <item>
-      <title>朝のニュース 12月1日</title>
-      <description>労働の賃上げ合意・エーアイ翻訳の新機能・物価動向とにんじんの日構想・パチンコ新機種・マダミス深夜急行の乗客たち・代々木公園の灯りと音のまつり
-出典 関東精密機器労働組合連合会・東京メディアラボ・日本経済団体物価安定委員会・日本レジャー機器協会・劇団夜汽車座・代々木公園イベント主催者の発表</description>
-      <pubDate>Tue, 01 Dec 2026 06:19:54 +0900</pubDate>
-      <guid isPermaLink="false">morning-news-2026-12-01</guid>
-      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-01.mp3" length="5652668" type="audio/mpeg"/>
-      <itunes:duration>00:15:42</itunes:duration>
     </item>
   </channel>
 </rss>
