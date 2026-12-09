@@ -14,6 +14,21 @@
       <link>https://tomtom87641-bot.github.io/morning-news</link>
     </image>
     <item>
+      <title>朝のニュース 12月10日</title>
+      <description>・労働:連合の年末一時金第一回集計とヘンゲの対面コミュニケーション賞与増額、最低賃金目安制度見直しの動き
+・エーアイ・テクノロジー:アリババのクウェン、フォーのオープンウェイト公開とナレッジワークなどの資金調達
+・経済・社会:日経平均の反落とイビデンのGPU基板投資、七から九月期GDP改定の動き
+・パチンコ業界:遊技機検定手数料引き下げの政令案と外国人アルバイト解禁の運用変更
+・マダミス・謎解き・イマーシブシアター:九段ハウスの百年目の晩餐ロンギングと上野の探偵キャンプ劇場
+・東京のイベント:サントリー美術館の法華経の美術とお台場のトウキョウベイライトウィッシュ
+
+出典:連合、警察庁、出入国在留管理庁、内閣府、労働新聞、各社発表資料、各種専門メディアおよび情報サイト</description>
+      <pubDate>Thu, 10 Dec 2026 06:28:17 +0900</pubDate>
+      <guid isPermaLink="false">morning-news-2026-12-10</guid>
+      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-10.mp3" length="5685788" type="audio/mpeg"/>
+      <itunes:duration>00:15:47</itunes:duration>
+    </item>
+    <item>
       <title>朝のニュース 12月9日</title>
       <description>労働・UAゼンセン2027春闘素案と中災防の無災害運動、冬ボーナス見通し・エーアイ・クロードのモデル整理とオープンエーアイの新機能、生成AI偽情報調査・経済・日銀利上げ方針と日経平均急落、食品値上げ動向・パチンコ・新型複合遊技機スマレボ・マダミス・犯罪捜査ゲーム新作とリアル脱出ゲーム・東京イベント・週末のマルシェと骨董市
 
@@ -71,15 +86,6 @@
       <guid isPermaLink="false">morning-news-2026-12-04</guid>
       <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-04.mp3" length="5706524" type="audio/mpeg"/>
       <itunes:duration>00:15:50</itunes:duration>
-    </item>
-    <item>
-      <title>朝のニュース 12月3日</title>
-      <description>労働・連合の来年の春季生活闘争方針・AIロボットや金融AI提携・経済・日経平均と冬のボーナス見通し・パチンコ業界の手数料改定と新台・マダミス・謎解き・イマーシブシアター・東京のクリスマスイベント
-使用媒体：連合、労働政策研究・研修機構、ファミリーマート、三菱ユーエフジェイ銀行、グーグル、共同通信、株式専門メディア、各調査機関、警察庁、業界メディア、東京メトロ、東京ドームシティ主催者、各イベント主催者</description>
-      <pubDate>Thu, 03 Dec 2026 06:22:22 +0900</pubDate>
-      <guid isPermaLink="false">morning-news-2026-12-03</guid>
-      <enclosure url="https://tomtom87641-bot.github.io/morning-news/episodes/2026-12-03.mp3" length="5741948" type="audio/mpeg"/>
-      <itunes:duration>00:15:56</itunes:duration>
     </item>
   </channel>
 </rss>
